@@ -1,0 +1,13 @@
+# CivicAI YOLOv8 Civic Infrastructure Dataset Config
+path: ./datasets/civic_issues
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: pothole
+  1: garbage
+  2: overflowing_dustbin
+  3: road_damage
+  4: water_accumulation
+  5: damaged_infrastructure

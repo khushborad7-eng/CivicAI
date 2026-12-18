@@ -1,0 +1,28 @@
+{
+  "dataset_type": "synthetic_bootstrap_v1",
+  "is_synthetic_bootstrap": true,
+  "trained_at": "2026-12-18T07:24:25.622651+00:00",
+  "train_samples": 480,
+  "test_samples": 120,
+  "priority_model": {
+    "algorithm": "RandomForestClassifier",
+    "version": "1.0.0",
+    "test_accuracy": 0.7167,
+    "test_f1_macro": 0.4328,
+    "feature_names": [
+      "category_risk",
+      "severity_score",
+      "ai_confidence",
+      "confirmations_norm",
+      "support_norm",
+      "recurring_area_norm",
+      "description_urgency"
+    ]
+  },
+  "resolution_eta_model": {
+    "algorithm": "GradientBoostingRegressor",
+    "version": "1.0.0",
+    "test_mae_hours": 6.21,
+    "test_r2": 0.779
+  }
+}

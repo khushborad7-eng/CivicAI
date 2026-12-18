@@ -1,0 +1,9 @@
+-r requirements-core.txt
+
+# Deep Learning, Computer Vision & NLP Stack
+torch==2.5.1
+ultralytics==8.3.40
+opencv-python-headless==4.10.0.84
+transformers==4.46.3
+sentence-transformers==3.3.1
+ffmpeg-python==0.2.0

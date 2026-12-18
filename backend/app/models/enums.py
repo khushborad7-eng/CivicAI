@@ -1,0 +1,74 @@
+"""Shared enumerations for CivicAI domain models."""
+
+import enum
+
+
+class RoleName(str, enum.Enum):
+    CITIZEN = "CITIZEN"
+    COMMUNITY_MODERATOR = "COMMUNITY_MODERATOR"
+    ADMINISTRATOR = "ADMINISTRATOR"
+    DEPARTMENT_STAFF = "DEPARTMENT_STAFF"
+
+
+class IssueStatus(str, enum.Enum):
+    SUBMITTED = "SUBMITTED"
+    AI_ANALYSIS = "AI_ANALYSIS"
+    COMMUNITY_VERIFICATION = "COMMUNITY_VERIFICATION"
+    PENDING_REVIEW = "PENDING_REVIEW"
+    VERIFIED = "VERIFIED"
+    ASSIGNED = "ASSIGNED"
+    IN_PROGRESS = "IN_PROGRESS"
+    RESOLVED = "RESOLVED"
+    CLOSED = "CLOSED"
+    REJECTED = "REJECTED"
+    REOPENED = "REOPENED"
+    DUPLICATE_LINKED = "DUPLICATE_LINKED"
+
+
+class IssuePriority(str, enum.Enum):
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+    CRITICAL = "CRITICAL"
+
+
+class VerificationAction(str, enum.Enum):
+    CONFIRM_EXISTS = "CONFIRM_EXISTS"
+    STILL_EXPERIENCING = "STILL_EXPERIENCING"
+    BECOME_WORSE = "BECOME_WORSE"
+    APPEARS_RESOLVED = "APPEARS_RESOLVED"
+    INACCURATE = "INACCURATE"
+
+
+class MediaType(str, enum.Enum):
+    IMAGE = "IMAGE"
+    VIDEO = "VIDEO"
+    BEFORE_IMAGE = "BEFORE_IMAGE"
+    AFTER_IMAGE = "AFTER_IMAGE"
+    EVIDENCE_IMAGE = "EVIDENCE_IMAGE"
+
+
+class RelationshipType(str, enum.Enum):
+    DUPLICATE_OF = "DUPLICATE_OF"
+    RELATED_TO = "RELATED_TO"
+    RECURRING_WITH = "RECURRING_WITH"
+
+
+class CitizenLevel(str, enum.Enum):
+    BEGINNER = "Beginner"
+    EXPLORER = "Explorer"
+    CONTRIBUTOR = "Contributor"
+    COMMUNITY_HERO = "Community Hero"
+    CIVIC_CHAMPION = "Civic Champion"
+
+
+class NotificationType(str, enum.Enum):
+    ISSUE_CREATED = "ISSUE_CREATED"
+    VERIFICATION_UPDATE = "VERIFICATION_UPDATE"
+    ASSIGNMENT = "ASSIGNMENT"
+    STATUS_CHANGE = "STATUS_CHANGE"
+    RESOLUTION = "RESOLUTION"
+    COMMENT = "COMMENT"
+    ACHIEVEMENT = "ACHIEVEMENT"
+    MODERATION = "MODERATION"
+    SYSTEM = "SYSTEM"
